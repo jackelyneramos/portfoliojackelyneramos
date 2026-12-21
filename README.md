@@ -17,6 +17,7 @@ Tenho interesse em desenvolvimento web, programação, bancos de dados, automaç
 
 | Projeto | Área |
 | --- | --- |
+| [Projeto AAPM — colaboração com Yasmin](https://github.com/YasminNathaly/Projeto-AAPM-software) | Desenvolvimento de sistemas em equipe |
 | [Controle de Produtos e Estoque](https://github.com/jackelyneramos/ProjetoAPI---Controle-de-Produtos-e-Estoque) | API REST, organização de dados e interface |
 | [Cafeteria](https://github.com/jackelyneramos/cafeteria) | Desenvolvimento front-end |
 
