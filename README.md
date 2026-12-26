@@ -20,6 +20,8 @@ Tenho interesse em desenvolvimento web, programação, bancos de dados, automaç
 | [Projeto AAPM — colaboração com Yasmin](https://github.com/YasminNathaly/Projeto-AAPM-software) | Desenvolvimento de sistemas em equipe |
 | [Controle de Produtos e Estoque](https://github.com/jackelyneramos/ProjetoAPI---Controle-de-Produtos-e-Estoque) | API REST, organização de dados e interface |
 | [Cafeteria](https://github.com/jackelyneramos/cafeteria) | Desenvolvimento front-end |
+| [Syncolatie Game](https://github.com/jackelyneramos/syncolatie-game-0.1) | Jogo 2D, JavaScript e integração com servidor Python |
+| [Biblioteca](https://github.com/jackelyneramos/Biblioteca) | Python, SQLite e operações CRUD |
 
 ## Como visualizar
 
